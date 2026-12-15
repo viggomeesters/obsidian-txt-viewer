@@ -3,8 +3,11 @@
   --txt-viewer-muted: var(--text-muted);
   --txt-viewer-code: var(--font-monospace);
   --txt-viewer-header: var(--background-secondary);
-  --txt-viewer-match: #f2d35d;
-  --txt-viewer-active: rgba(89, 200, 255, 0.18);
+  /* Search colours come from the theme. Older Obsidian versions define
+     --text-highlight-bg themselves; newer ones (checked in 1.15) leave it
+     to themes and define --highlight-background. */
+  --txt-viewer-match: var(--text-highlight-bg, var(--highlight-background));
+  --txt-viewer-active: rgba(var(--color-cyan-rgb), 0.18);
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -229,7 +232,7 @@
 .txt-viewer__match {
   background: var(--txt-viewer-match);
   border-radius: 3px;
-  color: #1f1a00;
+  color: var(--text-normal);
   padding: 0 1px;
 }
 
