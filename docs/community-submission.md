@@ -23,7 +23,7 @@
 
 ## Artifact attestations
 
-The repository contains `.github/workflows/release.yml` with `actions/attest-build-provenance@v3`. If GitHub Actions is disabled for the owner account, manual releases are still usable, but the automated review may show a recommendation about missing artifact attestations.
+Releases are built locally with `scripts/release-local.sh` from a clean clone of `main`, because GitHub Actions is unavailable for the owner account. They carry `SHA256SUMS.txt` instead of a build attestation, so the automated review shows a recommendation about missing artifact attestations. The workflow in `.github/workflows/release.yml` is not used.
 
 ## Directory Submission
 
