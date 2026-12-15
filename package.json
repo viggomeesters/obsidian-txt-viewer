@@ -1,6 +1,6 @@
 {
   "name": "obsidian-txt-viewer",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read-only TXT viewer plugin with line numbers, search navigation, filtering, and large-file guards.",
   "main": "main.js",
   "scripts": {
