@@ -4,8 +4,8 @@
   "description": "Read-only TXT viewer plugin with line numbers, search navigation, filtering, and large-file guards.",
   "main": "main.js",
   "scripts": {
-    "build": "node esbuild.config.mjs production",
-    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --dev",
     "test": "node scripts/text-test.mjs && node scripts/smoke-test.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint ."
