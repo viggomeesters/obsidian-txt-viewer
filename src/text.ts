@@ -1,3 +1,4 @@
+// Oefen-PR voor de sandboxroute van de plugin-run; wordt niet gemerged.
 export const RENDER_LINE_LIMIT = 10000;
 export const MATCH_RENDER_LIMIT = 1000;
 
